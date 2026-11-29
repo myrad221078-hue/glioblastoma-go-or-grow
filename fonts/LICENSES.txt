@@ -1,0 +1,2 @@
+Bundled fonts, all under the SIL Open Font License 1.1 (free to use and redistribute):
+  Inter (rsms), Source Sans 3 (Adobe), IBM Plex Sans (IBM), Liberation Sans (metric-compatible with Arial).

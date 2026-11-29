@@ -1,0 +1,21 @@
+# Compiled Java
+out/
+classes/
+chi/cls/
+*.class
+hs_err_pid*.log
+
+# Simulation output (large; regenerate with run_simulations.py)
+data/
+figure_data/
+output/
+chi/runs/
+*.tgz
+*.gif
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+*.iml
