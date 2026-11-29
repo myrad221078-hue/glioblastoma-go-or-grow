@@ -2,8 +2,6 @@
 
 Glioblastoma cells seem to face a trade-off: they can **migrate** (Go) or **divide** (Grow), but not both well at once. This project is an agent-based model, built in the [Hybrid Automata Library (HAL)](https://github.com/MathOnco/HAL) for Java, that asks how that choice is shaped by oxygen, blood vessels, and treatment. In particular it looks at anti-angiogenic drugs combined with irinotecan chemotherapy, given on a metronomic or pulsed schedule.
 
-Made by Myra Dang for a science fair.
-
 ## What the model does
 
 - A 550 × 550 lattice (20 µm per site, about 11 × 11 mm of tissue) with a glomeruloid capillary bed. Oxygen, VEGF and drug diffuse as PDE fields.
